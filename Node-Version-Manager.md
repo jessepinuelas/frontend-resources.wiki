@@ -1,5 +1,5 @@
 ### Why do you need a Node version manager?
-You don't, but it improves a developers experience significantly. Nvm affords several features to combat several short comings with the default installation. Below I have listed a few examples.  
+You don't, but it improves a developers experience significantly. NVM affords several features to combat several short comings with the default installation.   
 
 #### Prerequisite  
 [Install Git](https://git-scm.com/)  
